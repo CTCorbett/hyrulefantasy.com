@@ -1,1 +1,49 @@
 @import "reset.css";
+
+.spectral-sc-extralight { font-family: "Spectral SC", serif; font-weight: 200; font-style: normal; }
+.spectral-sc-light { font-family: "Spectral SC", serif; font-weight: 300; font-style: normal; }
+.spectral-sc-regular { font-family: "Spectral SC", serif; font-weight: 400; font-style: normal; }
+.spectral-sc-medium { font-family: "Spectral SC", serif; font-weight: 500; font-style: normal; }
+.spectral-sc-semibold { font-family: "Spectral SC", serif; font-weight: 600; font-style: normal; }
+.spectral-sc-bold { font-family: "Spectral SC", serif; font-weight: 700; font-style: normal; }
+.spectral-sc-extrabold { font-family: "Spectral SC", serif; font-weight: 800; font-style: normal; }
+.spectral-sc-extralight-italic { font-family: "Spectral SC", serif; font-weight: 200; font-style: italic; }
+.spectral-sc-light-italic { font-family: "Spectral SC", serif; font-weight: 300; font-style: italic; }
+.spectral-sc-regular-italic { font-family: "Spectral SC", serif; font-weight: 400; font-style: italic; }
+.spectral-sc-medium-italic { font-family: "Spectral SC", serif; font-weight: 500; font-style: italic; }
+.spectral-sc-semibold-italic { font-family: "Spectral SC", serif; font-weight: 600; font-style: italic; }
+.spectral-sc-bold-italic { font-family: "Spectral SC", serif; font-weight: 700; font-style: italic; }
+.spectral-sc-extrabold-italic { font-family: "Spectral SC", serif; font-weight: 800; font-style: italic; }
+
+.yuji-syuku-regular { font-family: "Yuji Syuku", serif; font-weight: 400; font-style: normal; }
+.rubik { font-family: "Rubik", sans-serif; font-optical-sizing: auto; font-weight: <weight>; font-style: normal; }
+.m-plus-u { font-family: "M PLUS U", sans-serif; font-optical-sizing: auto; font-weight: <weight>; font-style: normal; }
+
+body {
+	background: #201A26;
+	color: #C5D9D2;
+	font-family: "Rubik", sans-serif;
+	font-size: 16px;
+	padding: 2rem;
+}
+
+header, main, footer {
+	margin: 4rem 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: "Spectral SC", serif;
+	font-weight: 800;
+}
+
+h1 {
+	color: #BF9849;
+	font-size: 4rem;
+	letter-spacing: -0.15rem;
+}
+
+small {
+	color: #8994CC;
+	display: block;
+	font-style: italic;
+}
